@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/MyProject_Lab1/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/Mohammed/Desktop/Programming/MyProject_Lab1/include -g -std=gnu++17 -o CMakeFiles\\MyProject_Lab1.dir\\src\\main.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\MyProject_Lab1\\src\\main.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/MyProject_Lab1/src/main.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/MyProject_Lab1/build/CMakeFiles/MyProject_Lab1.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/MyProject_Lab1/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/Mohammed/Desktop/Programming/MyProject_Lab1/include -g -std=gnu++17 -o CMakeFiles\\MyProject_Lab1.dir\\src\\functions.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\MyProject_Lab1\\src\\functions.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/MyProject_Lab1/src/functions.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/MyProject_Lab1/build/CMakeFiles/MyProject_Lab1.dir/src/functions.cpp.obj"
+}
+]
